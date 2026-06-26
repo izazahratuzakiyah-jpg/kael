@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Babe Jevan</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="music" loop>
+    <source src="laskar-pelangi.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<div class="stars"></div>
+
+<section class="slide active" id="s1">
+    <h1>FOR BABE JEVAN</h1>
+    <button onclick="startWeb()">START</button>
+</section>
+
+<section class="slide" id="s2">
+    <h1>HAI BABE JEVAN</h1>
+    <button onclick="showSlide('s3')">LANJUT</button>
+</section>
+
+<section class="slide" id="s3">
+    <h1>JAGA KESEHATAN BANGKE</h1>
+    <button onclick="showSlide('s4')">LANJUT</button>
+</section>
+
+<section class="slide" id="s4">
+
+    <div class="gift"></div>
+
+    <div class="balloon b1" onclick="pecah(this,'Jangan lupa tidur')"></div>
+    <div class="balloon b2" onclick="pecah(this,'Jangan lupa makan')"></div>
+    <div class="balloon b3" onclick="pecah(this,'Jangan lupa berak')"></div>
+    <div class="balloon b4" onclick="pecah(this,'Jangan lupa istirahat')"></div>
+    <div class="balloon b5" onclick="pecah(this,'Jangan lupa Pangeran Kael')"></div>
+
+    <div id="popup"></div>
+
+</section>
+
+<section class="slide" id="s5">
+
+<div class="letter">
+
+<h2>Hai Babe Jevan</h2>
+
+<p>
+Gue Pangeran Kael.<br><br>
+Jaga kesehatan lu ya.<br><br>
+Lope.
+</p>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
